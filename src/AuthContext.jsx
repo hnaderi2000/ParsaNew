@@ -182,6 +182,7 @@ export const AuthProvider = ({ children }) => {
     roles: user?.roles || [],
     FacultyID: user?.FacultyID || null,
     DepartmentID: user?.DepartmentID || null,
+      nationalCode: user?.nationalCode || null, // ← اضافه شود
     facultyFilter,
     departmentFilter,
    
